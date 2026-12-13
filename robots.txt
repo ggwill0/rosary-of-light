@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ggwill0.github.io/rosary-of-light/sitemap.xml
