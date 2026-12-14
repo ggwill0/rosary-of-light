@@ -152,3 +152,10 @@ figcaption{margin-top:.5rem;color:var(--text);font-size:1.02rem;line-height:1.28
 
 /* Korean breaks between words, not inside them */
 html[lang="ko"] body{word-break:keep-all;overflow-wrap:break-word}
+
+/* App Store badge (official Apple artwork, unmodified; 2026-12-14) */
+.cta{align-items:center}
+.storebadge{display:inline-flex;align-items:center;line-height:0;border-radius:.5rem;margin:.25rem .35rem .25rem 0}
+.storebadge img{display:block;height:3.1rem;width:auto}
+.storebadge:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
+@media (max-width:420px){ .storebadge{margin-right:0;flex-basis:100%;justify-content:center} }
